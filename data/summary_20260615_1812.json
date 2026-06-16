@@ -1,0 +1,68 @@
+{
+  "citation": "Millar, Contreras & Naranjo (2026). Dispositional architecture of metacognitive efficiency. New Ideas in Psychology.",
+  "timestamp": "20260615_1812",
+  "N_agents": 200,
+  "N_time": 300,
+  "N_MC": 50,
+  "N_Sobol": 512,
+  "N_topo_reps": 30,
+  "hysteresis": {
+    "alpha": 1.284,
+    "T1": null,
+    "T2": null,
+    "delta_T": null,
+    "delta_T_teo": 1.1200196569703589
+  },
+  "mc_population": {
+    "var_mean": 1.4311340104424566,
+    "var_sd": 0.014871956471455922,
+    "pct_bimodal": 1.0,
+    "dip_p_median": 0.0
+  },
+  "sobol_ranking": [
+    {
+      "parameter": "mu_identity",
+      "S1": 0.3823556013043173,
+      "ST": 0.4058052400444326
+    },
+    {
+      "parameter": "mu_mindware",
+      "S1": 0.16799573419074298,
+      "ST": 0.2781420510708146
+    },
+    {
+      "parameter": "mu_meta_d",
+      "S1": 0.19131197689147034,
+      "ST": 0.2561533516635402
+    },
+    {
+      "parameter": "mu_nfcc",
+      "S1": 0.10850143344373345,
+      "ST": 0.11977222390987843
+    },
+    {
+      "parameter": "mu_nfc",
+      "S1": 0.026249134141810113,
+      "ST": 0.048168626016737257
+    },
+    {
+      "parameter": "sigma_noise",
+      "S1": -0.00011203514553326648,
+      "ST": 0.00017431703951369484
+    },
+    {
+      "parameter": "eta_c",
+      "S1": 0.0,
+      "ST": 0.0
+    }
+  ],
+  "kruskal_wallis": {
+    "H": 0.03526251526250235,
+    "p": 0.9825232635247501
+  },
+  "topologies_tested": [
+    "erdos_renyi",
+    "holme_kim",
+    "watts_strogatz"
+  ]
+}
